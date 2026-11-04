@@ -1,0 +1,49 @@
+id,text,label,language_label
+dummy_0000,"khushi ki koi seema nahi, promotion mil gayi",happiness,Hinglish
+dummy_0001,"naya phone mila, bohot exciting hai",happiness,Hinglish
+dummy_0002,"best day ever, family ke saath time spend kiya",happiness,Hinglish
+dummy_0003,"आज बहुत खुश हूँ, मेरा रिज़ल्ट अच्छा आया",happiness,Hindi
+dummy_0004,"আজ অনেক খুশি, পরীক্ষায় ভালো ফল করেছি",happiness,Bengali
+dummy_0005,"shaadi mein full enjoy kiya, sab log nach rahe the",happiness,Hinglish
+dummy_0006,"ఈరోజు చాలా సంతోషంగా ఉంది, కుటుంబంతో గడిపాను",happiness,Telugu
+dummy_0007,dil garden garden ho gaya is gaane ko sun kar,happiness,Hinglish
+dummy_0008,"usne mujhe dhoka diya, ab main naraz hoon",anger,Hinglish
+dummy_0009,"itni garmi mein AC kharab hai, sar phata ja raha hai gusse se",anger,Hinglish
+dummy_0010,"kya bakwaas hai, itni der kyun lagayi?",anger,Hinglish
+dummy_0011,"আমার খুব রাগ হচ্ছে, তুমি বারবার দেরি করছ",anger,Bengali
+dummy_0012,"எனக்கு மிகவும் கோபமாக இருக்கிறது, நீ ஏன் தாமதம் செய்கிறாய்",anger,Tamil
+dummy_0013,yaar yeh log bilkul pagal kar rahe hain mujhe,anger,Hinglish
+dummy_0014,"bakwas service, complaint kar di hai maine",anger,Hinglish
+dummy_0015,"मुझे तुम पर बहुत गुस्सा है, बार-बार झूठ क्यों बोलते हो",anger,Hindi
+dummy_0016,"आज बहुत दुखी हूँ, मेरा दिल टूट गया है",sadness,Hindi
+dummy_0017,"இன்று மிகவும் வருத்தமாக இருக்கிறது, யாரும் என்னுடன் பேசவில்லை",sadness,Tamil
+dummy_0018,"mujhe purani yaadein yaad aa rahi hain, dil bhar aaya",sadness,Hinglish
+dummy_0019,"rona aa raha hai, kuch samajh nahi aa raha",sadness,Hinglish
+dummy_0020,"ఈరోజు చాలా బాధగా ఉంది, ఎవరూ నాతో మాట్లాడడం లేదు",sadness,Telugu
+dummy_0021,"dil dukha hai, dost ne block kar diya",sadness,Hinglish
+dummy_0022,"aaj koi mujhse baat nahi kar raha, bohot bura lag raha hai",sadness,Hinglish
+dummy_0023,"aaj bahut udaas hoon, kisi se baat karne ka mann nahi",sadness,Hinglish
+dummy_0024,రాత్రి ఒంటరిగా ఉండటం చాలా భయంగా ఉంది,fear,Telugu
+dummy_0025,अंधेरे में अकेले जाने से बहुत डर लगता है,fear,Hindi
+dummy_0026,"kal presentation hai, bahut ghabrahat ho rahi hai",fear,Hinglish
+dummy_0027,"dil zor se dhadak raha hai, kuch ho jayega kya",fear,Hinglish
+dummy_0028,இரவில் தனியாக இருப்பதற்கு மிகவும் பயமாக இருக்கிறது,fear,Tamil
+dummy_0029,"sapne mein bhoot dekha, ab bhi darr lag raha hai",fear,Hinglish
+dummy_0030,"raat ko akela ghar mein hoon, dar lag raha hai",fear,Hinglish
+dummy_0031,"height se neeche dekh kar chakkar aa rahe hain, darr lagta hai",fear,Hinglish
+dummy_0032,ఆశ్చర్యం! ఇది పూర్తిగా ఊహించనిది,surprise,Telugu
+dummy_0033,arre wah! tumne toh kamaal kar diya,surprise,Hinglish
+dummy_0034,mujhe toh socha bhi nahi tha ki tum jeet jaoge,surprise,Hinglish
+dummy_0035,"wow, yeh toh bilkul unexpected tha",surprise,Hinglish
+dummy_0036,"oh my god, yeh kaise possible hua",surprise,Hinglish
+dummy_0037,"arre yaar, itna bada surprise de diya tumne",surprise,Hinglish
+dummy_0038,আরে বাহ! এটা তো একদম অপ্রত্যাশিত,surprise,Bengali
+dummy_0039,acha! aisa kab hua?,surprise,Hinglish
+dummy_0040,aisa bekaar aur ghatiya kaam mat karo,disgust,Hinglish
+dummy_0041,"kya ganda mazaak tha, bilkul bakwaas",disgust,Hinglish
+dummy_0042,yeh video dekh kar ulti aa rahi hai,disgust,Hinglish
+dummy_0043,"यह खाना बहुत घटिया है, बिल्कुल नहीं खा सकता",disgust,Hindi
+dummy_0044,"kitna gandh faila hua hai yahan, bilkul ghin aati hai",disgust,Hinglish
+dummy_0045,"இந்த உணவு மிகவும் மோசமாக உள்ளது, சாப்பிட முடியவில்லை",disgust,Tamil
+dummy_0046,"এই খাবারটা খুব খারাপ, একদম খাওয়া যায় না",disgust,Bengali
+dummy_0047,mujhe is smell se nafrat hai,disgust,Hinglish

@@ -1,0 +1,13 @@
+id,text,label,language_label
+dummy_0000,"mazaa aa gaya bhai, match jeet liya humne",happiness,Hinglish
+dummy_0001,"இன்று மிகவும் சந்தோஷம், நண்பர்களுடன் நேரம் செலவிட்டேன்",happiness,Tamil
+dummy_0002,"నాకు చాలా కోపం వస్తోంది, మీరు ఎందుకు ఆలస్యం చేస్తున్నారు",anger,Telugu
+dummy_0003,"yaar yeh traffic bilkul bardaasht nahi ho raha, gussa aa raha hai",anger,Hinglish
+dummy_0004,breakup ke baad kuch acha nahi lag raha,sadness,Hinglish
+dummy_0005,akela mehsoos ho raha hai aaj,sadness,Hinglish
+dummy_0006,"andhere mein akela jaana pad raha hai, bohot dar lag raha hai",fear,Hinglish
+dummy_0007,raat ko bahar jaane se darr lagta hai,fear,Hinglish
+dummy_0008,"kya baat hai, itni jaldi aa gaye?",surprise,Hinglish
+dummy_0009,अरे वाह! यह तो बिल्कुल अचानक हो गया,surprise,Hindi
+dummy_0010,uski harkatein bahut ghinouni lagti hain,disgust,Hinglish
+dummy_0011,"ఈ ఆహారం చాలా అసహ్యంగా ఉంది, తినలేను",disgust,Telugu

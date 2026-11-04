@@ -1,0 +1,13 @@
+id,text,label,language_label
+dummy_0000,"thank you so much, aapne meri help ki, bahut acha laga",happiness,Hinglish
+dummy_0001,"aaj bahut khush hoon yaar, exam pass ho gaya!",happiness,Hinglish
+dummy_0002,main itna gussa hoon ki bol nahi sakta,anger,Hinglish
+dummy_0003,tumne phir se mera phone kyun dekha? bahut gussa hai mujhe,anger,Hinglish
+dummy_0004,"papa ki tabiyat kharab hai, bahut tension aur dukh hai",sadness,Hinglish
+dummy_0005,"আজ খুব দুঃখ পাচ্ছি, কেউ আমার সাথে কথা বলছে না",sadness,Bengali
+dummy_0006,রাতে একা বাড়িতে থাকতে খুব ভয় লাগে,fear,Bengali
+dummy_0007,"exam ka result aa raha hai, bahut nervous hoon",fear,Hinglish
+dummy_0008,ஆச்சரியம்! இது முற்றிலும் எதிர்பாராதது,surprise,Tamil
+dummy_0009,kya? tumne sach mein aisa kiya?,surprise,Hinglish
+dummy_0010,is tarah ki gandi baatein mat karo,disgust,Hinglish
+dummy_0011,"yeh khana bilkul ganda hai, kha nahi sakta",disgust,Hinglish
