@@ -1,0 +1,13 @@
+text,gold,prediction,confidence
+"mazaa aa gaya bhai, match jeet liya humne",happiness,surprise,0.3480
+"இன்று மிகவும் சந்தோஷம், நண்பர்களுடன் நேரம் செலவிட்டேன்",happiness,sadness,0.2312
+"నాకు చాలా కోపం వస్తోంది, మీరు ఎందుకు ఆలస్యం చేస్తున్నారు",anger,anger,0.2279
+"yaar yeh traffic bilkul bardaasht nahi ho raha, gussa aa raha hai",anger,sadness,0.4901
+breakup ke baad kuch acha nahi lag raha,sadness,sadness,0.2749
+akela mehsoos ho raha hai aaj,sadness,fear,0.3744
+"andhere mein akela jaana pad raha hai, bohot dar lag raha hai",fear,sadness,0.3331
+raat ko bahar jaane se darr lagta hai,fear,fear,0.3595
+"kya baat hai, itni jaldi aa gaye?",surprise,surprise,0.3599
+अरे वाह! यह तो बिल्कुल अचानक हो गया,surprise,surprise,0.5121
+uski harkatein bahut ghinouni lagti hain,disgust,disgust,0.4043
+"ఈ ఆహారం చాలా అసహ్యంగా ఉంది, తినలేను",disgust,anger,0.2550

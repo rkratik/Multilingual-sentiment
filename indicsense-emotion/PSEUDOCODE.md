@@ -181,17 +181,19 @@ Weakness: Indic-script morphology is less specialized than IndicBERT.
 
 ```
 FUNCTION run_indicbert(train_df, dev_df, test_df, gold_df):
-    model_id = "ai4bharat/indic-bert"
+    model_id = "ai4bharat/IndicBERTv2-MLM-only"
     RETURN train(model_id, train_df, dev_df, test_df, gold_df)
 ```
 
 What happens inside the model:
-1. SentencePiece tokenizer trained on 12 Indic languages; strong coverage of
-   Devanagari, Bengali, Tamil, Telugu, etc.
-2. ALBERT-style Transformer (shared layers) produces contextual embeddings.
+1. Indic tokenizer (250k vocabulary) trained on 12 Indic languages; strong
+   coverage of Devanagari, Bengali, Tamil, Telugu, etc.
+2. 278M-parameter BERT-style encoder produces contextual token embeddings.
 3. The same 6-way classification head + softmax is attached and fine-tuned.
 
 Practical notes:
+- The original v1 checkpoint `ai4bharat/indic-bert` is a gated repo on the Hub;
+  this project uses the publicly downloadable `ai4bharat/IndicBERTv2-MLM-only`.
 - Native-script text usually benefits most from IndicBERT.
 - Pure Latin-script Hinglish is weaker because pretraining is mostly native
   script; mitigate with `normalization_pairs.json` (transliteration/normalization)
@@ -243,7 +245,42 @@ splits, same seed, same hyperparameters.
 
 ---
 
-## 7. Guardrails (from AGENTS.md)
+## 7. Runnable implementation
+
+The pseudocode above is implemented in `src/train_emotion_dummy.py`:
+
+```
+# 1. (re)generate the synthetic splits
+python src/make_dummy_data.py
+
+# 2. lightweight baseline (TF-IDF + LogisticRegression)
+python src/train_emotion_dummy.py --backend tfidf
+
+# 3. fine-tune mBERT and/or IndicBERT on the dummy splits
+python src/train_emotion_dummy.py --backend transformers --models mbert,indicbert \
+    --epochs 8 --batch-size 8 --max-length 64 --lr 3e-5
+```
+
+If `models/pretrained/{mbert,indicbert}` exist, the script loads those local
+checkpoints; otherwise it downloads `MODEL_IDS[name]` from the Hub.
+
+Outputs (under `models/dummy/`):
+
+```
+tfidf_logreg.joblib, predictions_tfidf.csv
+mbert/ (model + tokenizer),  predictions_mbert.csv
+indicbert/ (model + tokenizer), predictions_indicbert.csv
+metrics.json  (dev/test accuracy, macro-F1, per-class P/R/F1)
+```
+
+Dummy-data smoke-test results (8 epochs, CPU): mBERT test acc 0.50 / macro-F1
+0.47; IndicBERT test acc 0.42 / macro-F1 0.35; TF-IDF baseline 0.25 / 0.17.
+These numbers are meaningless for the real task — 12 test rows with disjoint
+vocabulary — and exist only to prove the pipeline runs end to end.
+
+---
+
+## 8. Guardrails (from AGENTS.md)
 
 1. Remove every train row whose `tweet_id` or normalized text appears in test
    before training (`src/prepare_data.py` already does this).
