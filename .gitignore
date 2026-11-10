@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# model weights are too large for git (hosted externally)
+*.safetensors
+pytorch_model.bin
